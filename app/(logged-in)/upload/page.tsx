@@ -16,10 +16,8 @@ export default async function Page() {
 
   const subscribed = await isUserSubscribed(userId);
 
- console.log("before subscriptonreqqq 🔥🔥")
    
   if (!subscribed) {
- console.log("after subscriptonreqqq 🔥🔥")
 
     return <SubscriptionRequired></SubscriptionRequired>;
   } else {
